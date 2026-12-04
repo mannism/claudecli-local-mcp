@@ -15,10 +15,6 @@ jobs:
         with:
           node-version: 22
       - run: npm ci
-      # Accepted-risk: GHSA-q8mj-m7cp-5q26 (qs moderate DoS via `qs.stringify` on null array entries when
-      # `encodeValuesOnly` is set). No reachable attack surface — this repo never calls `qs.stringify`,
-      # transitive callers (googleapis OAuth) do not pass user-controlled data through that codepath.
-      # Track upstream: `qs@6.15.2`.
       # ws HIGH advisories (GHSA-58qx-3vcg-4xpx uninitialized memory disclosure,
       # GHSA-96hv-2xvq-fx4p memory exhaustion DoS) and form-data HIGH advisory
       # (GHSA-hmw2-7cc7-3qxx CRLF injection) are resolved by package.json overrides
