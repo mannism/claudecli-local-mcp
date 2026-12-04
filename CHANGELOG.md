@@ -1,3 +1,10 @@
+## [1.0.4](https://github.com/mannism/claudecli-local-mcp/compare/v1.0.3...v1.0.4) (2026-12-04)
+
+
+### Bug Fixes
+
+* **deps:** clear production audit findings (proxy-addr, axios, body-parser, follow-redirects, ws, qs) ([#23](https://github.com/mannism/claudecli-local-mcp/issues/23)) ([bc16bec](https://github.com/mannism/claudecli-local-mcp/commit/bc16becdccc195856ba3aef900113cec6c396012))
+
 ## [1.0.3](https://github.com/mannism/claudecli-local-mcp/compare/v1.0.2...v1.0.3) (2026-06-16)
 
 
